@@ -1,7 +1,7 @@
 
 # Hi there, I'm Nikita S Patil! 👋
 
-### AI-Powered QA Automation Engineer | Software Tester | AI Enthusiast
+### Certified AI-Powered QA Automation Engineer | Java | Selenium | Playwright | TestNG | API Testing | GenAI | Open to Work
 
 > Ensuring software quality through intelligent automation,
 > analytical thinking and continuous innovation.
